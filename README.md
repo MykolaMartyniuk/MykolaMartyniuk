@@ -12,4 +12,4 @@ Working towards RF / microwave hardware: antennas, passive RF circuits, PCB.
 - PCB: KiCad, Altium Designer (learning)
 - Calculations and plots: MATLAB
 
-**Contact:** [Telegram](https://t.me/Casual_Chugunina) · cyclosarin180@gmail.com
+**Contact:** [Telegram](https://t.me/Casual_Chugunina) · martyniuk.mykola_re51@edu.kpi.ua
